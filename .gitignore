@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.tsbuildinfo
+
+# Original source files (optimised copies live in public/)
+Tarun CV.pdf
+pics work/
