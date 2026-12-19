@@ -203,7 +203,7 @@ export function Gallery() {
     <Section id="gallery" title="Gallery">
       <ul className="gallery">
         {gallery.map((g) => (
-          <li key={g.src} className={g.wide ? 'gallery-item gallery-item--wide' : 'gallery-item'}>
+          <li key={g.src} className={`gallery-item${g.full ? ' gallery-item--full' : g.wide ? ' gallery-item--wide' : ''}`}>
             <figure>
               <a href={g.src} target="_blank" rel="noopener" aria-label={`Open full image: ${g.caption}`}>
                 <img src={g.src} alt={g.alt} width={g.width} height={g.height} loading="lazy" decoding="async" />

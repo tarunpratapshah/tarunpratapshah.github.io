@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { profile } from '../data/profile'
-import { CloseIcon, DownloadIcon, MenuIcon } from './Icons'
+import { CloseIcon, MenuIcon } from './Icons'
 
 export const navItems = [
   { id: 'home', label: 'Home' },
@@ -84,11 +84,6 @@ export function Nav() {
               </a>
             </li>
           ))}
-          <li>
-            <a className="nav-cv" href={profile.cv.href} download={profile.cv.filename}>
-              <DownloadIcon size={15} /> Download CV
-            </a>
-          </li>
         </ul>
       </nav>
     </header>

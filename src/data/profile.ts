@@ -52,7 +52,8 @@ export type GalleryImage = {
   caption: string
   width: number
   height: number
-  wide?: boolean
+  wide?: boolean // spans two columns
+  full?: boolean // spans the whole row
 }
 
 export type Interest = {
@@ -366,14 +367,22 @@ export const gallery: GalleryImage[] = [
     caption: 'With the team on the ward',
     width: 1400,
     height: 953,
-    wide: true,
+    full: true,
   },
   {
-    src: 'images/graduation.webp',
-    alt: 'Dr Shah in academic gown holding a rolled certificate',
+    src: 'images/mrcs-portrait.webp',
+    alt: 'Dr Shah in academic gown and light-blue hood holding a rolled diploma',
     caption: 'MRCS graduation',
     width: 900,
-    height: 1200,
+    height: 1125,
+  },
+  {
+    src: 'images/mrcs-diploma.webp',
+    alt: 'Dr Shah shaking hands with a college official in ceremonial robes while receiving his diploma',
+    caption: 'Receiving the MRCS',
+    width: 1400,
+    height: 999,
+    wide: true,
   },
   {
     src: 'images/presenting-audit.webp',
