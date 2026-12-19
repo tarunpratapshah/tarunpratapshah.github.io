@@ -743,9 +743,8 @@ a.contact-link:hover {
 .gallery-item--full {
   grid-column: 1 / -1;
 }
-.gallery-item--full img {
-  height: 440px;
-  object-position: 50% 40%;
+.gallery .gallery-item--full img {
+  height: auto; /* show the whole photo, no cropping */
 }
 .gallery figure {
   margin: 0;
@@ -910,7 +909,7 @@ a.contact-link:hover {
   .gallery-item--full {
     grid-column: auto;
   }
-  .gallery-item--full img {
+  .gallery .gallery-item--full img {
     height: auto;
   }
   .gallery img {
