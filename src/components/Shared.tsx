@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { profile, type Link } from '../data/profile'
-import { DownloadIcon, LinkedInIcon, MailIcon, OrcidIcon, ScholarIcon } from './Icons'
+import { LinkedInIcon, MailIcon, OrcidIcon, ScholarIcon } from './Icons'
 
 /** Editorial section: heading column on the left, content on the right. */
 export function Section({
@@ -52,7 +52,7 @@ function ProfileLink({ link }: { link: Link }) {
   )
 }
 
-/** Email, profile links and CV, used in the hero and the footer. */
+/** Email and profile links, used in the hero and the footer. */
 export function ContactLinks({ compact = false }: { compact?: boolean }) {
   return (
     <ul className={`contact-links${compact ? ' contact-links--compact' : ''}`}>
@@ -65,12 +65,6 @@ export function ContactLinks({ compact = false }: { compact?: boolean }) {
       {profile.links.map((l) => (
         <ProfileLink key={l.label} link={l} />
       ))}
-      <li>
-        <a className="contact-link" href={profile.cv.href} download={profile.cv.filename}>
-          <DownloadIcon size={16} />
-          Download CV (PDF)
-        </a>
-      </li>
     </ul>
   )
 }

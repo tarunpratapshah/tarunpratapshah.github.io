@@ -30,12 +30,6 @@ export const MailIcon = (p: IconProps) => (
   </Svg>
 )
 
-export const DownloadIcon = (p: IconProps) => (
-  <Svg {...p}>
-    <path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" />
-  </Svg>
-)
-
 export const LinkedInIcon = (p: IconProps) => (
   <Svg {...p}>
     <rect x="3" y="3" width="18" height="18" rx="2" />

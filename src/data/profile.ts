@@ -77,7 +77,6 @@ export const profile = {
     { label: 'RCSEd member', value: '231473' },
   ],
   email: 'tarunpratap.shah@nhs.net',
-  cv: { href: 'cv/Tarun-Pratap-Shah-CV.pdf', filename: 'Tarun-Pratap-Shah-CV.pdf' },
   links: [
     { label: 'LinkedIn', href: PLACEHOLDER, placeholder: true },
     { label: 'Google Scholar', href: PLACEHOLDER, placeholder: true },
